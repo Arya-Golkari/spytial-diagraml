@@ -1,0 +1,102 @@
+{
+  "atoms": [
+    {
+      "id": "1.0",
+      "type": "float",
+      "label": "1.0"
+    },
+    {
+      "id": "2.0",
+      "type": "float",
+      "label": "2.0"
+    },
+    {
+      "id": "n0",
+      "type": "Rectangle",
+      "label": "rectangle_shape",
+      "__module__": "__main__",
+      "__qualname__": "Rectangle"
+    }
+  ],
+  "relations": [
+    {
+      "id": "height",
+      "name": "height",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "1.0"
+          ],
+          "types": [
+            "Rectangle",
+            "float"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "width",
+      "name": "width",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "2.0"
+          ],
+          "types": [
+            "Rectangle",
+            "float"
+          ]
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "float",
+      "types": [
+        "float",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "1.0",
+          "type": "float",
+          "label": "1.0"
+        },
+        {
+          "id": "2.0",
+          "type": "float",
+          "label": "2.0"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "Rectangle",
+      "types": [
+        "Rectangle",
+        "Shape",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n0",
+          "type": "Rectangle",
+          "label": "rectangle_shape"
+        }
+      ],
+      "isBuiltin": false
+    }
+  ],
+  "rootId": "n0"
+}

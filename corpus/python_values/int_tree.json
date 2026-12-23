@@ -1,0 +1,275 @@
+{
+  "atoms": [
+    {
+      "id": "n1",
+      "type": "IntTreeLeaf",
+      "label": "IntTreeLeaf0",
+      "__module__": "__main__",
+      "__qualname__": "IntTreeLeaf"
+    },
+    {
+      "id": "n4",
+      "type": "IntTreeLeaf",
+      "label": "IntTreeLeaf1",
+      "__module__": "__main__",
+      "__qualname__": "IntTreeLeaf"
+    },
+    {
+      "id": "n5",
+      "type": "IntTreeLeaf",
+      "label": "IntTreeLeaf2",
+      "__module__": "__main__",
+      "__qualname__": "IntTreeLeaf"
+    },
+    {
+      "id": "3",
+      "type": "int",
+      "label": "3"
+    },
+    {
+      "id": "n3",
+      "type": "IntTreeNode",
+      "label": "IntTreeNode1",
+      "__module__": "__main__",
+      "__qualname__": "IntTreeNode"
+    },
+    {
+      "id": "n6",
+      "type": "IntTreeLeaf",
+      "label": "IntTreeLeaf3",
+      "__module__": "__main__",
+      "__qualname__": "IntTreeLeaf"
+    },
+    {
+      "id": "2",
+      "type": "int",
+      "label": "2"
+    },
+    {
+      "id": "n2",
+      "type": "IntTreeNode",
+      "label": "IntTreeNode0",
+      "__module__": "__main__",
+      "__qualname__": "IntTreeNode"
+    },
+    {
+      "id": "1",
+      "type": "int",
+      "label": "1"
+    },
+    {
+      "id": "n0",
+      "type": "IntTreeNode",
+      "label": "int_tree",
+      "__module__": "__main__",
+      "__qualname__": "IntTreeNode"
+    }
+  ],
+  "relations": [
+    {
+      "id": "left",
+      "name": "left",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n3",
+            "n4"
+          ],
+          "types": [
+            "IntTreeNode",
+            "IntTreeLeaf"
+          ]
+        },
+        {
+          "atoms": [
+            "n2",
+            "n3"
+          ],
+          "types": [
+            "IntTreeNode",
+            "IntTreeNode"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "n1"
+          ],
+          "types": [
+            "IntTreeNode",
+            "IntTreeLeaf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "name": "right",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n3",
+            "n5"
+          ],
+          "types": [
+            "IntTreeNode",
+            "IntTreeLeaf"
+          ]
+        },
+        {
+          "atoms": [
+            "n2",
+            "n6"
+          ],
+          "types": [
+            "IntTreeNode",
+            "IntTreeLeaf"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "n2"
+          ],
+          "types": [
+            "IntTreeNode",
+            "IntTreeNode"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "value",
+      "name": "value",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n3",
+            "3"
+          ],
+          "types": [
+            "IntTreeNode",
+            "int"
+          ]
+        },
+        {
+          "atoms": [
+            "n2",
+            "2"
+          ],
+          "types": [
+            "IntTreeNode",
+            "int"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "1"
+          ],
+          "types": [
+            "IntTreeNode",
+            "int"
+          ]
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "IntTreeLeaf",
+      "types": [
+        "IntTreeLeaf",
+        "IntTree",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n1",
+          "type": "IntTreeLeaf",
+          "label": "IntTreeLeaf0"
+        },
+        {
+          "id": "n4",
+          "type": "IntTreeLeaf",
+          "label": "IntTreeLeaf1"
+        },
+        {
+          "id": "n5",
+          "type": "IntTreeLeaf",
+          "label": "IntTreeLeaf2"
+        },
+        {
+          "id": "n6",
+          "type": "IntTreeLeaf",
+          "label": "IntTreeLeaf3"
+        }
+      ],
+      "isBuiltin": false
+    },
+    {
+      "id": "int",
+      "types": [
+        "int",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "3",
+          "type": "int",
+          "label": "3"
+        },
+        {
+          "id": "2",
+          "type": "int",
+          "label": "2"
+        },
+        {
+          "id": "1",
+          "type": "int",
+          "label": "1"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "IntTreeNode",
+      "types": [
+        "IntTreeNode",
+        "IntTree",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n3",
+          "type": "IntTreeNode",
+          "label": "IntTreeNode1"
+        },
+        {
+          "id": "n2",
+          "type": "IntTreeNode",
+          "label": "IntTreeNode0"
+        },
+        {
+          "id": "n0",
+          "type": "IntTreeNode",
+          "label": "int_tree"
+        }
+      ],
+      "isBuiltin": false
+    }
+  ],
+  "rootId": "n0"
+}

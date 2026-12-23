@@ -1,0 +1,396 @@
+{
+  "atoms": [
+    {
+      "id": "False",
+      "type": "bool",
+      "label": "False"
+    },
+    {
+      "id": "n1",
+      "type": "ExprBool",
+      "label": "ExprBool0",
+      "__module__": "__main__",
+      "__qualname__": "ExprBool"
+    },
+    {
+      "id": "True",
+      "type": "bool",
+      "label": "True"
+    },
+    {
+      "id": "n2",
+      "type": "ExprBool",
+      "label": "ExprBool1",
+      "__module__": "__main__",
+      "__qualname__": "ExprBool"
+    },
+    {
+      "id": "-1",
+      "type": "int",
+      "label": "-1"
+    },
+    {
+      "id": "n5",
+      "type": "ExprInt",
+      "label": "ExprInt0",
+      "__module__": "__main__",
+      "__qualname__": "ExprInt"
+    },
+    {
+      "id": "2",
+      "type": "int",
+      "label": "2"
+    },
+    {
+      "id": "n6",
+      "type": "ExprInt",
+      "label": "ExprInt1",
+      "__module__": "__main__",
+      "__qualname__": "ExprInt"
+    },
+    {
+      "id": "n4",
+      "type": "ExprPlus",
+      "label": "ExprPlus0",
+      "__module__": "__main__",
+      "__qualname__": "ExprPlus"
+    },
+    {
+      "id": "1",
+      "type": "int",
+      "label": "1"
+    },
+    {
+      "id": "n7",
+      "type": "ExprInt",
+      "label": "ExprInt2",
+      "__module__": "__main__",
+      "__qualname__": "ExprInt"
+    },
+    {
+      "id": "n3",
+      "type": "ExprEq",
+      "label": "ExprEq0",
+      "__module__": "__main__",
+      "__qualname__": "ExprEq"
+    },
+    {
+      "id": "n0",
+      "type": "ExprIf",
+      "label": "expr",
+      "__module__": "__main__",
+      "__qualname__": "ExprIf"
+    }
+  ],
+  "relations": [
+    {
+      "id": "value",
+      "name": "value",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n1",
+            "False"
+          ],
+          "types": [
+            "ExprBool",
+            "bool"
+          ]
+        },
+        {
+          "atoms": [
+            "n2",
+            "True"
+          ],
+          "types": [
+            "ExprBool",
+            "bool"
+          ]
+        },
+        {
+          "atoms": [
+            "n5",
+            "-1"
+          ],
+          "types": [
+            "ExprInt",
+            "int"
+          ]
+        },
+        {
+          "atoms": [
+            "n6",
+            "2"
+          ],
+          "types": [
+            "ExprInt",
+            "int"
+          ]
+        },
+        {
+          "atoms": [
+            "n7",
+            "1"
+          ],
+          "types": [
+            "ExprInt",
+            "int"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "name": "left",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n4",
+            "n5"
+          ],
+          "types": [
+            "ExprPlus",
+            "ExprInt"
+          ]
+        },
+        {
+          "atoms": [
+            "n3",
+            "n4"
+          ],
+          "types": [
+            "ExprEq",
+            "ExprPlus"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "n1"
+          ],
+          "types": [
+            "ExprIf",
+            "ExprBool"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "name": "right",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n4",
+            "n6"
+          ],
+          "types": [
+            "ExprPlus",
+            "ExprInt"
+          ]
+        },
+        {
+          "atoms": [
+            "n3",
+            "n7"
+          ],
+          "types": [
+            "ExprEq",
+            "ExprInt"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "n2"
+          ],
+          "types": [
+            "ExprIf",
+            "ExprBool"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scrutinee",
+      "name": "scrutinee",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "n3"
+          ],
+          "types": [
+            "ExprIf",
+            "ExprEq"
+          ]
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "bool",
+      "types": [
+        "bool",
+        "int",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "False",
+          "type": "bool",
+          "label": "False"
+        },
+        {
+          "id": "True",
+          "type": "bool",
+          "label": "True"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "ExprBool",
+      "types": [
+        "ExprBool",
+        "Expr",
+        "Generic",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n1",
+          "type": "ExprBool",
+          "label": "ExprBool0"
+        },
+        {
+          "id": "n2",
+          "type": "ExprBool",
+          "label": "ExprBool1"
+        }
+      ],
+      "isBuiltin": false
+    },
+    {
+      "id": "int",
+      "types": [
+        "int",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "-1",
+          "type": "int",
+          "label": "-1"
+        },
+        {
+          "id": "2",
+          "type": "int",
+          "label": "2"
+        },
+        {
+          "id": "1",
+          "type": "int",
+          "label": "1"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "ExprInt",
+      "types": [
+        "ExprInt",
+        "Expr",
+        "Generic",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n5",
+          "type": "ExprInt",
+          "label": "ExprInt0"
+        },
+        {
+          "id": "n6",
+          "type": "ExprInt",
+          "label": "ExprInt1"
+        },
+        {
+          "id": "n7",
+          "type": "ExprInt",
+          "label": "ExprInt2"
+        }
+      ],
+      "isBuiltin": false
+    },
+    {
+      "id": "ExprPlus",
+      "types": [
+        "ExprPlus",
+        "Expr",
+        "Generic",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n4",
+          "type": "ExprPlus",
+          "label": "ExprPlus0"
+        }
+      ],
+      "isBuiltin": false
+    },
+    {
+      "id": "ExprEq",
+      "types": [
+        "ExprEq",
+        "Expr",
+        "Generic",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n3",
+          "type": "ExprEq",
+          "label": "ExprEq0"
+        }
+      ],
+      "isBuiltin": false
+    },
+    {
+      "id": "ExprIf",
+      "types": [
+        "ExprIf",
+        "Expr",
+        "Generic",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n0",
+          "type": "ExprIf",
+          "label": "expr"
+        }
+      ],
+      "isBuiltin": false
+    }
+  ],
+  "rootId": "n0"
+}

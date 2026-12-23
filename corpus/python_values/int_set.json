@@ -1,0 +1,129 @@
+{
+  "atoms": [
+    {
+      "id": "1",
+      "type": "int",
+      "label": "1"
+    },
+    {
+      "id": "5",
+      "type": "int",
+      "label": "5"
+    },
+    {
+      "id": "-3",
+      "type": "int",
+      "label": "-3"
+    },
+    {
+      "id": "17",
+      "type": "int",
+      "label": "17"
+    },
+    {
+      "id": "n0",
+      "type": "set",
+      "label": "int_set"
+    }
+  ],
+  "relations": [
+    {
+      "id": "contains",
+      "name": "contains",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "1"
+          ],
+          "types": [
+            "set",
+            "int"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "5"
+          ],
+          "types": [
+            "set",
+            "int"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "-3"
+          ],
+          "types": [
+            "set",
+            "int"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "17"
+          ],
+          "types": [
+            "set",
+            "int"
+          ]
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "int",
+      "types": [
+        "int",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "1",
+          "type": "int",
+          "label": "1"
+        },
+        {
+          "id": "5",
+          "type": "int",
+          "label": "5"
+        },
+        {
+          "id": "-3",
+          "type": "int",
+          "label": "-3"
+        },
+        {
+          "id": "17",
+          "type": "int",
+          "label": "17"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "set",
+      "types": [
+        "set",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n0",
+          "type": "set",
+          "label": "int_set"
+        }
+      ],
+      "isBuiltin": false
+    }
+  ],
+  "rootId": "n0"
+}

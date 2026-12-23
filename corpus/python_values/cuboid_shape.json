@@ -1,0 +1,132 @@
+{
+  "atoms": [
+    {
+      "id": "3.0",
+      "type": "float",
+      "label": "3.0"
+    },
+    {
+      "id": "2.0",
+      "type": "float",
+      "label": "2.0"
+    },
+    {
+      "id": "1.0",
+      "type": "float",
+      "label": "1.0"
+    },
+    {
+      "id": "n0",
+      "type": "Cuboid",
+      "label": "cuboid_shape",
+      "__module__": "__main__",
+      "__qualname__": "Cuboid"
+    }
+  ],
+  "relations": [
+    {
+      "id": "depth",
+      "name": "depth",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "3.0"
+          ],
+          "types": [
+            "Cuboid",
+            "float"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "height",
+      "name": "height",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "2.0"
+          ],
+          "types": [
+            "Cuboid",
+            "float"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "width",
+      "name": "width",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "1.0"
+          ],
+          "types": [
+            "Cuboid",
+            "float"
+          ]
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "float",
+      "types": [
+        "float",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "3.0",
+          "type": "float",
+          "label": "3.0"
+        },
+        {
+          "id": "2.0",
+          "type": "float",
+          "label": "2.0"
+        },
+        {
+          "id": "1.0",
+          "type": "float",
+          "label": "1.0"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "Cuboid",
+      "types": [
+        "Cuboid",
+        "Shape",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n0",
+          "type": "Cuboid",
+          "label": "cuboid_shape"
+        }
+      ],
+      "isBuiltin": false
+    }
+  ],
+  "rootId": "n0"
+}

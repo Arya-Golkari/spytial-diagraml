@@ -1,0 +1,28 @@
+{
+  "atoms": [
+    {
+      "id": "1.0",
+      "type": "float",
+      "label": "1.0"
+    }
+  ],
+  "relations": [],
+  "types": [
+    {
+      "id": "float",
+      "types": [
+        "float",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "1.0",
+          "type": "float",
+          "label": "1.0"
+        }
+      ],
+      "isBuiltin": true
+    }
+  ],
+  "rootId": "1.0"
+}

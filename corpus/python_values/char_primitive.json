@@ -1,0 +1,28 @@
+{
+  "atoms": [
+    {
+      "id": "\"A\"",
+      "type": "str",
+      "label": "A"
+    }
+  ],
+  "relations": [],
+  "types": [
+    {
+      "id": "str",
+      "types": [
+        "str",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "\"A\"",
+          "type": "str",
+          "label": "A"
+        }
+      ],
+      "isBuiltin": true
+    }
+  ],
+  "rootId": "\"A\""
+}

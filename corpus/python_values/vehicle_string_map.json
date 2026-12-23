@@ -1,0 +1,739 @@
+{
+  "atoms": [
+    {
+      "id": "None",
+      "type": "NoneType",
+      "label": "None"
+    },
+    {
+      "id": "\"bike\"",
+      "type": "str",
+      "label": "bike"
+    },
+    {
+      "id": "n1",
+      "type": "Vehicle",
+      "label": "k",
+      "__module__": "__main__",
+      "__qualname__": "Vehicle"
+    },
+    {
+      "id": "\"lorry\"",
+      "type": "str",
+      "label": "lorry"
+    },
+    {
+      "id": "18",
+      "type": "int",
+      "label": "18"
+    },
+    {
+      "id": "n2",
+      "type": "Vehicle",
+      "label": "k",
+      "__module__": "__main__",
+      "__qualname__": "Vehicle"
+    },
+    {
+      "id": "\"small lorry\"",
+      "type": "str",
+      "label": "small lorry"
+    },
+    {
+      "id": "20",
+      "type": "int",
+      "label": "20"
+    },
+    {
+      "id": "n3",
+      "type": "Vehicle",
+      "label": "k",
+      "__module__": "__main__",
+      "__qualname__": "Vehicle"
+    },
+    {
+      "id": "\"big lorry\"",
+      "type": "str",
+      "label": "big lorry"
+    },
+    {
+      "id": "False",
+      "type": "bool",
+      "label": "False"
+    },
+    {
+      "id": "\"car\"",
+      "type": "str",
+      "label": "car"
+    },
+    {
+      "id": "n4",
+      "type": "Vehicle",
+      "label": "k",
+      "__module__": "__main__",
+      "__qualname__": "Vehicle"
+    },
+    {
+      "id": "300",
+      "type": "int",
+      "label": "300"
+    },
+    {
+      "id": "\"motorbike\"",
+      "type": "str",
+      "label": "motorbike"
+    },
+    {
+      "id": "n5",
+      "type": "Vehicle",
+      "label": "k",
+      "__module__": "__main__",
+      "__qualname__": "Vehicle"
+    },
+    {
+      "id": "\"small motorbike\"",
+      "type": "str",
+      "label": "small motorbike"
+    },
+    {
+      "id": "500",
+      "type": "int",
+      "label": "500"
+    },
+    {
+      "id": "n6",
+      "type": "Vehicle",
+      "label": "k",
+      "__module__": "__main__",
+      "__qualname__": "Vehicle"
+    },
+    {
+      "id": "\"medium motorbike\"",
+      "type": "str",
+      "label": "medium motorbike"
+    },
+    {
+      "id": "1000",
+      "type": "int",
+      "label": "1000"
+    },
+    {
+      "id": "n7",
+      "type": "Vehicle",
+      "label": "k",
+      "__module__": "__main__",
+      "__qualname__": "Vehicle"
+    },
+    {
+      "id": "\"big motorbike\"",
+      "type": "str",
+      "label": "big motorbike"
+    },
+    {
+      "id": "n0",
+      "type": "dict",
+      "label": "vehicle_string_map"
+    }
+  ],
+  "relations": [
+    {
+      "id": "cc",
+      "name": "cc",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n1",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n2",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n3",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n4",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n5",
+            "300"
+          ],
+          "types": [
+            "Vehicle",
+            "int"
+          ]
+        },
+        {
+          "atoms": [
+            "n6",
+            "500"
+          ],
+          "types": [
+            "Vehicle",
+            "int"
+          ]
+        },
+        {
+          "atoms": [
+            "n7",
+            "1000"
+          ],
+          "types": [
+            "Vehicle",
+            "int"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reliant_robin",
+      "name": "reliant_robin",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n1",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n2",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n3",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n4",
+            "False"
+          ],
+          "types": [
+            "Vehicle",
+            "bool"
+          ]
+        },
+        {
+          "atoms": [
+            "n5",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n6",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n7",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tag",
+      "name": "tag",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n1",
+            "\"bike\""
+          ],
+          "types": [
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n2",
+            "\"lorry\""
+          ],
+          "types": [
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n3",
+            "\"lorry\""
+          ],
+          "types": [
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n4",
+            "\"car\""
+          ],
+          "types": [
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n5",
+            "\"motorbike\""
+          ],
+          "types": [
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n6",
+            "\"motorbike\""
+          ],
+          "types": [
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n7",
+            "\"motorbike\""
+          ],
+          "types": [
+            "Vehicle",
+            "str"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wheels",
+      "name": "wheels",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n1",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n2",
+            "18"
+          ],
+          "types": [
+            "Vehicle",
+            "int"
+          ]
+        },
+        {
+          "atoms": [
+            "n3",
+            "20"
+          ],
+          "types": [
+            "Vehicle",
+            "int"
+          ]
+        },
+        {
+          "atoms": [
+            "n4",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n5",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n6",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n7",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kv",
+      "name": "kv",
+      "types": [
+        "object",
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "n1",
+            "\"bike\""
+          ],
+          "types": [
+            "dict",
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "n2",
+            "\"small lorry\""
+          ],
+          "types": [
+            "dict",
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "n3",
+            "\"big lorry\""
+          ],
+          "types": [
+            "dict",
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "n4",
+            "\"car\""
+          ],
+          "types": [
+            "dict",
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "n5",
+            "\"small motorbike\""
+          ],
+          "types": [
+            "dict",
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "n6",
+            "\"medium motorbike\""
+          ],
+          "types": [
+            "dict",
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "n7",
+            "\"big motorbike\""
+          ],
+          "types": [
+            "dict",
+            "Vehicle",
+            "str"
+          ]
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "NoneType",
+      "types": [
+        "NoneType",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "None",
+          "type": "NoneType",
+          "label": "None"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "str",
+      "types": [
+        "str",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "\"bike\"",
+          "type": "str",
+          "label": "bike"
+        },
+        {
+          "id": "\"lorry\"",
+          "type": "str",
+          "label": "lorry"
+        },
+        {
+          "id": "\"small lorry\"",
+          "type": "str",
+          "label": "small lorry"
+        },
+        {
+          "id": "\"big lorry\"",
+          "type": "str",
+          "label": "big lorry"
+        },
+        {
+          "id": "\"car\"",
+          "type": "str",
+          "label": "car"
+        },
+        {
+          "id": "\"motorbike\"",
+          "type": "str",
+          "label": "motorbike"
+        },
+        {
+          "id": "\"small motorbike\"",
+          "type": "str",
+          "label": "small motorbike"
+        },
+        {
+          "id": "\"medium motorbike\"",
+          "type": "str",
+          "label": "medium motorbike"
+        },
+        {
+          "id": "\"big motorbike\"",
+          "type": "str",
+          "label": "big motorbike"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "Vehicle",
+      "types": [
+        "Vehicle",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n1",
+          "type": "Vehicle",
+          "label": "k"
+        },
+        {
+          "id": "n2",
+          "type": "Vehicle",
+          "label": "k"
+        },
+        {
+          "id": "n3",
+          "type": "Vehicle",
+          "label": "k"
+        },
+        {
+          "id": "n4",
+          "type": "Vehicle",
+          "label": "k"
+        },
+        {
+          "id": "n5",
+          "type": "Vehicle",
+          "label": "k"
+        },
+        {
+          "id": "n6",
+          "type": "Vehicle",
+          "label": "k"
+        },
+        {
+          "id": "n7",
+          "type": "Vehicle",
+          "label": "k"
+        }
+      ],
+      "isBuiltin": false
+    },
+    {
+      "id": "int",
+      "types": [
+        "int",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "18",
+          "type": "int",
+          "label": "18"
+        },
+        {
+          "id": "20",
+          "type": "int",
+          "label": "20"
+        },
+        {
+          "id": "300",
+          "type": "int",
+          "label": "300"
+        },
+        {
+          "id": "500",
+          "type": "int",
+          "label": "500"
+        },
+        {
+          "id": "1000",
+          "type": "int",
+          "label": "1000"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "bool",
+      "types": [
+        "bool",
+        "int",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "False",
+          "type": "bool",
+          "label": "False"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "dict",
+      "types": [
+        "dict",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n0",
+          "type": "dict",
+          "label": "vehicle_string_map"
+        }
+      ],
+      "isBuiltin": false
+    }
+  ],
+  "rootId": "n0"
+}

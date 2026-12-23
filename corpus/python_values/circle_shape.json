@@ -1,0 +1,72 @@
+{
+  "atoms": [
+    {
+      "id": "2.0",
+      "type": "float",
+      "label": "2.0"
+    },
+    {
+      "id": "n0",
+      "type": "Circle",
+      "label": "circle_shape",
+      "__module__": "__main__",
+      "__qualname__": "Circle"
+    }
+  ],
+  "relations": [
+    {
+      "id": "radius",
+      "name": "radius",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "2.0"
+          ],
+          "types": [
+            "Circle",
+            "float"
+          ]
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "float",
+      "types": [
+        "float",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "2.0",
+          "type": "float",
+          "label": "2.0"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "Circle",
+      "types": [
+        "Circle",
+        "Shape",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n0",
+          "type": "Circle",
+          "label": "circle_shape"
+        }
+      ],
+      "isBuiltin": false
+    }
+  ],
+  "rootId": "n0"
+}

@@ -1,0 +1,13 @@
+constraints:
+- hideAtom:
+    selector: NoneType
+    source:
+      location: values.py:59
+      text: '@spytial.hideAtom(selector="NoneType")'
+directives:
+- flag: hideDisconnectedBuiltIns
+- attribute:
+    field: tag
+    source:
+      location: values.py:57
+      text: '@spytial.attribute(field="tag")'

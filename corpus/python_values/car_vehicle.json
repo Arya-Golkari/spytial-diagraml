@@ -1,0 +1,172 @@
+{
+  "atoms": [
+    {
+      "id": "None",
+      "type": "NoneType",
+      "label": "None"
+    },
+    {
+      "id": "False",
+      "type": "bool",
+      "label": "False"
+    },
+    {
+      "id": "\"car\"",
+      "type": "str",
+      "label": "car"
+    },
+    {
+      "id": "n0",
+      "type": "Vehicle",
+      "label": "car_vehicle",
+      "__module__": "__main__",
+      "__qualname__": "Vehicle"
+    }
+  ],
+  "relations": [
+    {
+      "id": "cc",
+      "name": "cc",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reliant_robin",
+      "name": "reliant_robin",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "False"
+          ],
+          "types": [
+            "Vehicle",
+            "bool"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tag",
+      "name": "tag",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "\"car\""
+          ],
+          "types": [
+            "Vehicle",
+            "str"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wheels",
+      "name": "wheels",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "NoneType",
+      "types": [
+        "NoneType",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "None",
+          "type": "NoneType",
+          "label": "None"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "bool",
+      "types": [
+        "bool",
+        "int",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "False",
+          "type": "bool",
+          "label": "False"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "str",
+      "types": [
+        "str",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "\"car\"",
+          "type": "str",
+          "label": "car"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "Vehicle",
+      "types": [
+        "Vehicle",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n0",
+          "type": "Vehicle",
+          "label": "car_vehicle"
+        }
+      ],
+      "isBuiltin": false
+    }
+  ],
+  "rootId": "n0"
+}

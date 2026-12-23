@@ -1,0 +1,151 @@
+{
+  "atoms": [
+    {
+      "id": "None",
+      "type": "NoneType",
+      "label": "None"
+    },
+    {
+      "id": "\"bike\"",
+      "type": "str",
+      "label": "bike"
+    },
+    {
+      "id": "n0",
+      "type": "Vehicle",
+      "label": "bike_vehicle",
+      "__module__": "__main__",
+      "__qualname__": "Vehicle"
+    }
+  ],
+  "relations": [
+    {
+      "id": "cc",
+      "name": "cc",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reliant_robin",
+      "name": "reliant_robin",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tag",
+      "name": "tag",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "\"bike\""
+          ],
+          "types": [
+            "Vehicle",
+            "str"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wheels",
+      "name": "wheels",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n0",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "NoneType",
+      "types": [
+        "NoneType",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "None",
+          "type": "NoneType",
+          "label": "None"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "str",
+      "types": [
+        "str",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "\"bike\"",
+          "type": "str",
+          "label": "bike"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "Vehicle",
+      "types": [
+        "Vehicle",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n0",
+          "type": "Vehicle",
+          "label": "bike_vehicle"
+        }
+      ],
+      "isBuiltin": false
+    }
+  ],
+  "rootId": "n0"
+}

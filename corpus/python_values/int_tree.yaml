@@ -1,0 +1,8 @@
+constraints: []
+directives:
+- flag: hideDisconnectedBuiltIns
+- attribute:
+    field: value
+    source:
+      location: values.py:173
+      text: '@spytial.attribute(field="value")'

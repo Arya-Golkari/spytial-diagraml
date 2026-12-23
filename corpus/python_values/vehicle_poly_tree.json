@@ -1,0 +1,544 @@
+{
+  "atoms": [
+    {
+      "id": "n1",
+      "type": "TreeLeaf",
+      "label": "TreeLeaf0",
+      "__module__": "__main__",
+      "__qualname__": "TreeLeaf"
+    },
+    {
+      "id": "n4",
+      "type": "TreeLeaf",
+      "label": "TreeLeaf1",
+      "__module__": "__main__",
+      "__qualname__": "TreeLeaf"
+    },
+    {
+      "id": "n5",
+      "type": "TreeLeaf",
+      "label": "TreeLeaf2",
+      "__module__": "__main__",
+      "__qualname__": "TreeLeaf"
+    },
+    {
+      "id": "None",
+      "type": "NoneType",
+      "label": "None"
+    },
+    {
+      "id": "False",
+      "type": "bool",
+      "label": "False"
+    },
+    {
+      "id": "\"car\"",
+      "type": "str",
+      "label": "car"
+    },
+    {
+      "id": "n6",
+      "type": "Vehicle",
+      "label": "car_vehicle",
+      "__module__": "__main__",
+      "__qualname__": "Vehicle"
+    },
+    {
+      "id": "n3",
+      "type": "TreeNode",
+      "label": "TreeNode1",
+      "__module__": "__main__",
+      "__qualname__": "TreeNode"
+    },
+    {
+      "id": "n7",
+      "type": "TreeLeaf",
+      "label": "TreeLeaf3",
+      "__module__": "__main__",
+      "__qualname__": "TreeLeaf"
+    },
+    {
+      "id": "300",
+      "type": "int",
+      "label": "300"
+    },
+    {
+      "id": "\"motorbike\"",
+      "type": "str",
+      "label": "motorbike"
+    },
+    {
+      "id": "n8",
+      "type": "Vehicle",
+      "label": "motorbike_vehicle",
+      "__module__": "__main__",
+      "__qualname__": "Vehicle"
+    },
+    {
+      "id": "n2",
+      "type": "TreeNode",
+      "label": "TreeNode0",
+      "__module__": "__main__",
+      "__qualname__": "TreeNode"
+    },
+    {
+      "id": "\"bike\"",
+      "type": "str",
+      "label": "bike"
+    },
+    {
+      "id": "n9",
+      "type": "Vehicle",
+      "label": "bike_vehicle",
+      "__module__": "__main__",
+      "__qualname__": "Vehicle"
+    },
+    {
+      "id": "n0",
+      "type": "TreeNode",
+      "label": "vehicle_poly_tree",
+      "__module__": "__main__",
+      "__qualname__": "TreeNode"
+    }
+  ],
+  "relations": [
+    {
+      "id": "cc",
+      "name": "cc",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n6",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n8",
+            "300"
+          ],
+          "types": [
+            "Vehicle",
+            "int"
+          ]
+        },
+        {
+          "atoms": [
+            "n9",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reliant_robin",
+      "name": "reliant_robin",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n6",
+            "False"
+          ],
+          "types": [
+            "Vehicle",
+            "bool"
+          ]
+        },
+        {
+          "atoms": [
+            "n8",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n9",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tag",
+      "name": "tag",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n6",
+            "\"car\""
+          ],
+          "types": [
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n8",
+            "\"motorbike\""
+          ],
+          "types": [
+            "Vehicle",
+            "str"
+          ]
+        },
+        {
+          "atoms": [
+            "n9",
+            "\"bike\""
+          ],
+          "types": [
+            "Vehicle",
+            "str"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wheels",
+      "name": "wheels",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n6",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n8",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        },
+        {
+          "atoms": [
+            "n9",
+            "None"
+          ],
+          "types": [
+            "Vehicle",
+            "NoneType"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "name": "left",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n3",
+            "n4"
+          ],
+          "types": [
+            "TreeNode",
+            "TreeLeaf"
+          ]
+        },
+        {
+          "atoms": [
+            "n2",
+            "n3"
+          ],
+          "types": [
+            "TreeNode",
+            "TreeNode"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "n1"
+          ],
+          "types": [
+            "TreeNode",
+            "TreeLeaf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "name": "right",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n3",
+            "n5"
+          ],
+          "types": [
+            "TreeNode",
+            "TreeLeaf"
+          ]
+        },
+        {
+          "atoms": [
+            "n2",
+            "n7"
+          ],
+          "types": [
+            "TreeNode",
+            "TreeLeaf"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "n2"
+          ],
+          "types": [
+            "TreeNode",
+            "TreeNode"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "value",
+      "name": "value",
+      "types": [
+        "object",
+        "object"
+      ],
+      "tuples": [
+        {
+          "atoms": [
+            "n3",
+            "n6"
+          ],
+          "types": [
+            "TreeNode",
+            "Vehicle"
+          ]
+        },
+        {
+          "atoms": [
+            "n2",
+            "n8"
+          ],
+          "types": [
+            "TreeNode",
+            "Vehicle"
+          ]
+        },
+        {
+          "atoms": [
+            "n0",
+            "n9"
+          ],
+          "types": [
+            "TreeNode",
+            "Vehicle"
+          ]
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "TreeLeaf",
+      "types": [
+        "TreeLeaf",
+        "Tree",
+        "Generic",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n1",
+          "type": "TreeLeaf",
+          "label": "TreeLeaf0"
+        },
+        {
+          "id": "n4",
+          "type": "TreeLeaf",
+          "label": "TreeLeaf1"
+        },
+        {
+          "id": "n5",
+          "type": "TreeLeaf",
+          "label": "TreeLeaf2"
+        },
+        {
+          "id": "n7",
+          "type": "TreeLeaf",
+          "label": "TreeLeaf3"
+        }
+      ],
+      "isBuiltin": false
+    },
+    {
+      "id": "NoneType",
+      "types": [
+        "NoneType",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "None",
+          "type": "NoneType",
+          "label": "None"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "bool",
+      "types": [
+        "bool",
+        "int",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "False",
+          "type": "bool",
+          "label": "False"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "str",
+      "types": [
+        "str",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "\"car\"",
+          "type": "str",
+          "label": "car"
+        },
+        {
+          "id": "\"motorbike\"",
+          "type": "str",
+          "label": "motorbike"
+        },
+        {
+          "id": "\"bike\"",
+          "type": "str",
+          "label": "bike"
+        }
+      ],
+      "isBuiltin": true
+    },
+    {
+      "id": "Vehicle",
+      "types": [
+        "Vehicle",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n6",
+          "type": "Vehicle",
+          "label": "car_vehicle"
+        },
+        {
+          "id": "n8",
+          "type": "Vehicle",
+          "label": "motorbike_vehicle"
+        },
+        {
+          "id": "n9",
+          "type": "Vehicle",
+          "label": "bike_vehicle"
+        }
+      ],
+      "isBuiltin": false
+    },
+    {
+      "id": "TreeNode",
+      "types": [
+        "TreeNode",
+        "Tree",
+        "Generic",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n3",
+          "type": "TreeNode",
+          "label": "TreeNode1"
+        },
+        {
+          "id": "n2",
+          "type": "TreeNode",
+          "label": "TreeNode0"
+        },
+        {
+          "id": "n0",
+          "type": "TreeNode",
+          "label": "vehicle_poly_tree"
+        }
+      ],
+      "isBuiltin": false
+    },
+    {
+      "id": "int",
+      "types": [
+        "int",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "300",
+          "type": "int",
+          "label": "300"
+        }
+      ],
+      "isBuiltin": true
+    }
+  ],
+  "rootId": "n0"
+}

@@ -1,0 +1,28 @@
+{
+  "atoms": [
+    {
+      "id": "\"Cynthia Chinasaokwu Onyedinmanasu Owezuke Amarachukwu Echimino Erivo\"",
+      "type": "str",
+      "label": "Cynthia Chinasaokwu Onyedinmanasu Owezuke Amarachukwu Echimino Erivo"
+    }
+  ],
+  "relations": [],
+  "types": [
+    {
+      "id": "str",
+      "types": [
+        "str",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "\"Cynthia Chinasaokwu Onyedinmanasu Owezuke Amarachukwu Echimino Erivo\"",
+          "type": "str",
+          "label": "Cynthia Chinasaokwu Onyedinmanasu Owezuke Amarachukwu Echimino Erivo"
+        }
+      ],
+      "isBuiltin": true
+    }
+  ],
+  "rootId": "\"Cynthia Chinasaokwu Onyedinmanasu Owezuke Amarachukwu Echimino Erivo\""
+}

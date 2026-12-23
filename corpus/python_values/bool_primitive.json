@@ -1,0 +1,29 @@
+{
+  "atoms": [
+    {
+      "id": "True",
+      "type": "bool",
+      "label": "True"
+    }
+  ],
+  "relations": [],
+  "types": [
+    {
+      "id": "bool",
+      "types": [
+        "bool",
+        "int",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "True",
+          "type": "bool",
+          "label": "True"
+        }
+      ],
+      "isBuiltin": true
+    }
+  ],
+  "rootId": "True"
+}

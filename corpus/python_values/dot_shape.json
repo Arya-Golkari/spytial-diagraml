@@ -1,0 +1,31 @@
+{
+  "atoms": [
+    {
+      "id": "n0",
+      "type": "Dot",
+      "label": "dot_shape",
+      "__module__": "__main__",
+      "__qualname__": "Dot"
+    }
+  ],
+  "relations": [],
+  "types": [
+    {
+      "id": "Dot",
+      "types": [
+        "Dot",
+        "Shape",
+        "object"
+      ],
+      "atoms": [
+        {
+          "id": "n0",
+          "type": "Dot",
+          "label": "dot_shape"
+        }
+      ],
+      "isBuiltin": false
+    }
+  ],
+  "rootId": "n0"
+}

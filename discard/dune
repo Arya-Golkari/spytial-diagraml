@@ -5,8 +5,8 @@
 )
 
 (executables
- (names client values)
- (modules client values)
+ (names client)
+ (modules client)
  (libraries diagraml)
 )
 

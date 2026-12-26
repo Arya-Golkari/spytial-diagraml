@@ -1,0 +1,4 @@
+(executable
+ (name diagraml)
+ (modules diagraml)
+)
